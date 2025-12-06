@@ -1,0 +1,84 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.project-section {
+  display: flex;
+  gap: 40px;
+  padding: 60px;
+}
+
+.left {
+  width: 40%;
+}
+
+.left h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #d7b46a;
+  line-height: 1.2;
+}
+
+.left p {
+  margin: 20px 0 30px;
+  max-width: 350px;
+  color: #ccc;
+}
+
+.info h3 {
+  font-size: 14px;
+  color: #d7b46a;
+  margin-bottom: 5px;
+}
+
+.info p {
+  margin-bottom: 20px;
+}
+
+.project-img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.right {
+  width: 60%;
+}
+
+.tabs {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+  font-size: 12px;
+}
+
+.tabs span {
+  color: #aaa;
+  cursor: pointer;
+}
+
+.tabs .active {
+  color: #d7b46a;
+}
+
+.slider-nav {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #444;
+  display: inline-block;
+}
+
+.dot.active {
+  background: #fff;
+}
