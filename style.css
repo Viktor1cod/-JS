@@ -1,84 +1,140 @@
+* { box-sizing: border-box; }
+
 body {
   background: #111;
   color: #fff;
   font-family: 'Montserrat', sans-serif;
+  margin: 0;
 }
 
 .project-section {
   display: flex;
-  gap: 40px;
-  padding: 60px;
+  gap: 70px;
+  padding: 70px 80px;
+  align-items: flex-start;
 }
 
+/* LEFT */
 .left {
-  width: 40%;
+  width: 34%;
+  max-width: 430px;
 }
 
 .left h2 {
-  font-size: 34px;
+  font-size: 26px;
   font-weight: 700;
   color: #d7b46a;
-  line-height: 1.2;
+  line-height: 1.25;
+  letter-spacing: 0.5px;
+  margin: 0 0 18px;
+  position: relative;
+  padding-bottom: 16px;
 }
 
-.left p {
-  margin: 20px 0 30px;
-  max-width: 350px;
-  color: #ccc;
+.left h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 90px;
+  height: 1px;
+  background: #d7b46a;
+  opacity: 0.9;
+}
+
+.left > p {
+  margin: 0 0 34px;
+  max-width: 320px;
+  color: #cfcfcf;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* INFO GRID like 2nd screenshot */
+.info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 45px;
+  row-gap: 26px;
+  margin: 0;
 }
 
 .info h3 {
-  font-size: 14px;
+  font-size: 11px;
   color: #d7b46a;
-  margin-bottom: 5px;
+  margin: 0 0 10px;
+  letter-spacing: 0.6px;
 }
 
 .info p {
-  margin-bottom: 20px;
-}
-
-.project-img {
-  width: 100%;
-  border-radius: 6px;
-}
-
-.right {
-  width: 60%;
-}
-
-.tabs {
-  display: flex;
-  gap: 30px;
-  margin-bottom: 20px;
+  margin: 0;
   font-size: 12px;
+  color: #fff;
+  line-height: 1.35;
 }
 
-.tabs span {
-  color: #aaa;
-  cursor: pointer;
-}
-
-.tabs .active {
-  color: #d7b46a;
-}
-
+/* NAV (arrows + dots) */
 .slider-nav {
-  margin-top: 30px;
+  margin-top: 28px;
   display: flex;
   align-items: center;
-  gap: 10px;
-  font-size: 20px;
-  cursor: pointer;
+  gap: 12px;
+  font-size: 16px;
 }
 
-.dot {
+.arrow {
+  user-select: none;
+  cursor: pointer;
+  color: #fff;
+  opacity: 0.9;
+}
+
+.slider-nav .dot {
   width: 8px;
   height: 8px;
   border-radius: 50%;
   background: #444;
+  border: none;
+  padding: 0;
+  outline: none;
+  cursor: pointer;
   display: inline-block;
 }
 
-.dot.active {
+.slider-nav .dot.active {
   background: #fff;
+}
+
+/* RIGHT */
+.right {
+  width: 66%;
+  min-width: 0;
+}
+
+/* Tabs placement like top line in 2nd screenshot */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  margin-bottom: 18px;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.tabs .tab {
+  color: #aaa;
+  cursor: pointer;
+}
+
+.tabs .tab.active {
+  color: #d7b46a;
+}
+
+/* image smaller and centered */
+.project-img {
+  width: min(760px, 100%);
+  display: block;
+  margin: 0 auto;
+  border-radius: 2px;
 }
